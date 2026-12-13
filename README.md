@@ -123,3 +123,4 @@ Prism includes a scripting interface and can be driven through COM automation, w
 GraphPad Prism is a registered trademark of Dotmatics (formerly GraphPad Software). Windows is a trademark of Microsoft Corporation. Screenshots, menu names, and dialog labels may differ between Prism versions; consult the installed release notes for exact behavior.
 
 <!-- m:7c4accc8ca -->
+
